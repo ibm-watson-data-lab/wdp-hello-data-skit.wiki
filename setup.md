@@ -7,17 +7,18 @@ Complete the following steps before working with this starter kit
 5. <a href="#stepfive">Add database connections to the project</a>
 6. <a href="#stepsix">Add a data file to the project</a>
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 
 <a name="stepone"></a>
-<hr/>
+***
+
 **Step 1: Log in to Data Science Experience**
 
-Click here to log in (or sign up): [Data Science Experience](http://datascience.ibm.com/analytics)
-<p>&nbsp;</p>
+1. Click here to log in (or sign up): [Data Science Experience](http://datascience.ibm.com/analytics)
 <p>&nbsp;</p>
 <a name="steptwo"></a>
-<hr/>
+
+***
+
 **Step 2: Add Data Catalog**
 1. Click the avator icon in the upper-right corner (it displays your initials by default.)
 2. From the menu, select **Add Other Apps** and then add Data Catalog:
@@ -25,11 +26,12 @@ Click here to log in (or sign up): [Data Science Experience](http://datascience.
     2. Scroll down to select the Beta and then click **Create**.
     3. Change the name from the default, if you want to, and then click **Confirm**.
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 <a name="stepthree"></a>
-<hr/>
-Step 3: Set up databases
-------------------------
+
+***
+
+**Step 3: Set up databases**
+
 1. Provision an IBM Cloudant NoSQL DB service instance:
 
     (If you already have an instance in IBM Cloud, skip this step.)
@@ -54,11 +56,12 @@ Step 3: Set up databases
 
     **Note:** The Entry plan shows a monthly cost in the confirmation modal, but the Entry plan is free if you use less than 1GB of storage, which you will be for this starter kit.
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 <a name="stepfour"></a>
-<hr/>
-Step 4: Create a project
-------------------------
+
+***
+
+**Step 4: Create a project**
+
 1. Open the projects view by selecting **View All Projects** from the **Projects** menu at the top of the page.
 2. Create a new project named **data access demo**:
     - Associate a Spark service instance.
@@ -77,11 +80,12 @@ Step 4: Create a project
         2. After the new Cloud Object Storage (Beta) instance is created, close the new window, and click "Reload" in the project creation window.
         3. From the drop-down menu, select the new Cloud Object Storage (Beta) instance you just provisioned.
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 <a name="stepfive"></a>
-<hr/>
-Step 5: Add database connections to the project
------------------------------------------------
+
+***
+
+**Step 5: Add database connections to the project**
+
 1. On the *data access demo* project page, select the **Assets** tab.
 2. Create a connection to your Cloudant database:
     1. Choose **Connection** from the **Add to project** menu.
@@ -90,11 +94,12 @@ Step 5: Add database connections to the project
     1. Choose **Connection** from the **Add to project** menu.
     2. Select the Db2 Warehouse on Cloud service instance you provisioned.
 <p>&nbsp;</p>
-<p>&nbsp;</p>
 <a name="stepsix"></a>
-<hr/>
-Step 6: Add a data file to the project
---------------------------------------
+
+***
+
+**Step 6: Add a data file to the project**
+
 1. Download the following file to your local machine: <a href='https://raw.githubusercontent.com/ibm-watson-data-lab/wdp-skit-cookbook/master/SETUP/sample_csv_file.csv' download>sample\_csv\_file.csv</a>.
 
     (Alternatively, you could use any .csv file you already have.)
